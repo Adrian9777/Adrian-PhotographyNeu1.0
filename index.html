@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!---->
+    <meta name="description" content="Pictures">
+    <meta name="keywords" content="Pictures Freiburg Miami New York Portugal Sizilien Spanien Tuerkei">
+    <meta name="author" content="Adrian Scheele">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adrian Photography</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles/grid.css">
+    <link rel="stylesheet" href="menü.css">
+    <link rel="stylesheet" href="styles/tabs.css">
+
+</head>
+
+<body>
+<header>
+
+    <h1>Adrian Scheele Photography</h1>
+    <!--Input type chackboxtrackt den status unserer Navigation-->
+    <input type="checkbox" class="side-menu" id="side-menu">
+    <!--label muss mit der id des inputs verknüpft sein-->
+
+    <label for="side-menu" class="hamb"><span class="hamb-line"></span></label>
+    <nav class="mobileNav">
+        <!--Für Navigation immer Nav verwenden und unordered list !!!-->
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="california.html">California</a></li>
+            <li><a href="miami.html">Miami</a></li>
+            <li><a href="å#">New York</a></li>
+            <li><a href="#">Freibiurg</a></li>
+            <li><a href="#">Kontakt</a></li>
+        </ul>
+    </nav>
+</header>
+<main>
+    <div class="tab">
+        <button id="defaultOpen  rasterAktiv" class="tablinks" onclick="openAnsicht(event, 'raster')"><img class="rasterIcon"
+                                                                                              src="raster.gif"></button>
+        <button  id="singleView" class="tablinks" onclick="openAnsicht(event, 'vollBild')"><img src="vollbild.gif" class="rasterIcon">
+        </button>
+
+    </div>
+    <div id="raster" class="tabcontent">
+        <div class="row">
+            <div class="col small-4 medium-3">
+                <img src="img/index/freiburg4.jpg" alt="Freiburg Martinstor">
+            </div>
+            <div class="col small-4 medium-3">
+                <img src="img/index/NewYork7.jpg" alt="New York Downtown">
+            </div>
+            <div class="col small-4 medium-3">
+                <img src="img/index/portugal1.jpg" alt="Portugal">
+            </div>
+            <div class="col small-4 medium-3">
+                <img src="img/index/newyork8.jpg" alt="New York Manhattan">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/california7.jpg" alt="California La Jolla">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Miami3.jpg" alt="Miami Beach">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/NewYork13.jpg" alt="New York Times Square">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Miami6.jpg" alt="Miami Beach">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Miami4.jpg" alt="Miami Beach">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Portugal1.jpg" alt="Portugal">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Miami1.jpg" alt="Miami Downtown">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/NewYork9.jpg" alt="New York One World Trade Center">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/NewYork2.jpg" alt="New York Times Square">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/NewYork1.jpg" alt="New York Times Square">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/NewYork3.jpg" alt="New York Times Square">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/California2.jpg" alt="California">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/California5.jpg" alt="California">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Spanien1.jpg" alt="Spanien">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Tuerkei4.jpg" alt="Turkei Palm trees">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Sizilien.jpg" alt="Sizilien">
+            </div>
+
+            <div class="small-4 medium-3">
+                <img src="img/index/Freiburg2.jpg" alt="Freiburg Dreisam">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Freiburg3.jpg" alt="Freiburger Muenster">
+            </div>
+            <div class="small-4 medium-3">
+                <img src="img/index/Freiburg5.jpg" alt="Freiburger Muenster">
+            </div>
+        </div>
+    </div>
+
+
+
+</main>
+<footer>
+
+</footer>
+<script src="js/main.js"></script>
+</body>
+
+</html>
